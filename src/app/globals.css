@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+
+  --color-mp-canvas: #e8f4fc;
+  --color-mp-sidebar: #ddeef8;
+  --color-mp-panel: #f0fbff;
+  --color-mp-auth-left: #f2f2f2;
+  --color-mp-card: #ffffff;
+  --color-mp-charcoal: #2d2d2d;
+  --color-mp-muted: #6b7280;
+  --color-mp-border: #e5e7eb;
+  --color-mp-logout: #e85d4c;
+  --color-mp-nav-active: #2d2d2d;
+  --radius-mp-card: 1rem;
+  --shadow-mp-card: 0 4px 24px rgb(0 0 0 / 0.06);
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-mp-canvas);
+  color: var(--color-mp-charcoal);
+}
